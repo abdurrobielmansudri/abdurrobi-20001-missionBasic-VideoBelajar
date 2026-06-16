@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - videobelajar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo" style="display: flex; align-items: center; gap: 8px;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="#22c55e">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/>
+            </svg>
+            <h2 style="margin: 0; font-size: 1.5rem;">video<span>belajar</span></h2>
+        </div>
+        
+        <!-- Bungkus avatar dan tombol keluar dalam satu grup kanan -->
+        <div class="header-right">
+            <div class="profile-avatar">
+                <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=100&h=100" alt="Avatar Profil">
+            </div>
+            <!-- Tombol Keluar yang mengarah kembali ke halaman Login -->
+            <a href="login.html" class="btn-logout">Keluar</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1>Temukan Kumpulan Video Belajar Terbaik di Sini</h1>
+                <p>Tingkatkan keahlianmu bersama mentor profesional dengan materi yang dirancang khusus untuk industri saat ini.</p>
+                <a href="#koleksi" class="btn-hero">Mulai Belajar</a>
+            </div>
+        </section>
+
+        <section id="koleksi" class="course-section">
+            <h2>Koleksi Video Pembelajaran Unggulan</h2>
+            <p class="section-subtitle">Jelajahi berbagai kategori kelas untuk memulai perjalanan jenjang kariermu.</p>
+
+            <div class="category-tabs">
+                <button class="tab-btn active">Semua Kelas</button>
+                <button class="tab-btn">Pemasaran</button>
+                <button class="tab-btn">Desain</button>
+                <button class="tab-btn">Pengembangan Diri</button>
+                <button class="tab-btn">Bisnis</button>
+            </div>
+
+            <div class="course-grid">
+                <div class="course-card">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=500" alt="Thumbnail Kursus" class="course-thumb">
+                    <div class="course-body">
+                        <span class="badge">Pemasaran</span>
+                        <h3>Strategi Digital Marketing untuk Pemula</h3>
+                        <p class="mentor">Mentor: Andi Wijaya</p>
+                        <div class="course-footer">
+                            <span class="price">Rp 149.000</span>
+                            <span class="rating">⭐ 4.8 (120)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?auto=format&fit=crop&w=500" alt="Thumbnail Kursus" class="course-thumb">
+                    <div class="course-body">
+                        <span class="badge">Desain</span>
+                        <h3>UI/UX Design Fundamental dengan Figma</h3>
+                        <p class="mentor">Mentor: Rian Setiawan</p>
+                        <div class="course-footer">
+                            <span class="price">Rp 199.000</span>
+                            <span class="rating">⭐ 4.9 (85)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=500" alt="Thumbnail Kursus" class="course-thumb">
+                    <div class="course-body">
+                        <span class="badge">Bisnis</span>
+                        <h3>Cara Validasi Ide Bisnis & Manajemen Produk</h3>
+                        <p class="mentor">Mentor: Diana Putri</p>
+                        <div class="course-footer">
+                            <span class="price">Rp 249.000</span>
+                            <span class="rating">⭐ 4.7 (94)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <img src="https://images.unsplash.com/photo-1472289065668-ce650ac443d2?auto=format&fit=crop&w=500" alt="Thumbnail Kursus" class="course-thumb">
+                    <div class="course-body">
+                        <span class="badge">Pengembangan Diri</span>
+                        <h3>Manajemen Waktu & Produktivitas Kerja</h3>
+                        <p class="mentor">Mentor: Eko Prasetyo</p>
+                        <div class="course-footer">
+                            <span class="price">Rp 99.000</span>
+                            <span class="rating">⭐ 4.6 (210)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <img src="https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&w=500" alt="Thumbnail Kursus" class="course-thumb">
+                    <div class="course-body">
+                        <span class="badge">Pemasaran</span>
+                        <h3>Copywriting Tradisional vs AI Digital Copy</h3>
+                        <p class="mentor">Mentor: Sinta Bella</p>
+                        <div class="course-footer">
+                            <span class="price">Rp 129.000</span>
+                            <span class="rating">⭐ 4.8 (67)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=500" alt="Thumbnail Kursus" class="course-thumb">
+                    <div class="course-body">
+                        <span class="badge">Desain</span>
+                        <h3>Panduan Membuat Design System yang Konsisten</h3>
+                        <p class="mentor">Mentor: Kevin Sanjaya</p>
+                        <div class="course-footer">
+                            <span class="price">Rp 219.000</span>
+                            <span class="rating">⭐ 4.9 (43)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=500" alt="Thumbnail Kursus" class="course-thumb">
+                    <div class="course-body">
+                        <span class="badge">Bisnis</span>
+                        <h3>Strategi Scaling Up untuk Bisnis UMKM</h3>
+                        <p class="mentor">Mentor: Denny Wahyudi</p>
+                        <div class="course-footer">
+                            <span class="price">Rp 189.000</span>
+                            <span class="rating">⭐ 4.5 (88)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=500" alt="Thumbnail Kursus" class="course-thumb">
+                    <div class="course-body">
+                        <span class="badge">Pengembangan Diri</span>
+                        <h3>Public Speaking & Teknik Presentasi Memukau</h3>
+                        <p class="mentor">Mentor: Citra Kirana</p>
+                        <div class="course-footer">
+                            <span class="price">Rp 159.000</span>
+                            <span class="rating">⭐ 4.7 (154)</span>
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+        <section class="newsletter-section">
+            <div class="newsletter-box">
+                <h2>Mau Dapat Info Kelas Gratis?</h2>
+                <p>Daftarkan email Anda untuk mendapatkan update e-newsletter mingguan dan promo kelas menarik dari videobelajar!</p>
+                <form class="newsletter-form" action="#" method="POST">
+                    <input type="email" placeholder="Masukkan email aktif Anda" required>
+                    <button type="submit">Langganan</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-info">
+                <h3>video<span>belajar</span></h3>
+                <p>Platform pembelajaran video interaktif terbaik untuk meningkatkan skill masa kini.</p>
+                <p class="copyright">&copy; 2026 videobelajar. All rights reserved.</p>
+                <p class="created-by" style="font-size: 0.8rem; color: #22c55e; margin-top: 5px; font-weight: 600;">⚡ Created with by Abdurrobi</p>
+            </div>
+            <div class="footer-links">
+                <h4>Kategori</h4>
+                <a href="#">Pemasaran</a>
+                <a href="#">Desain</a>
+                <a href="#">Pengembangan Diri</a>
+                <a href="#">Bisnis</a>
+            </div>
+            <div class="footer-socials">
+                <h4>Ikuti Kami</h4>
+                <div class="social-icons">
+                    <a href="#">Instagram</a> | <a href="#">LinkedIn</a> | <a href="#">YouTube</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
